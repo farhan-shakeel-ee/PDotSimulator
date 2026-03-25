@@ -24,11 +24,11 @@ It is built with a focus on simplicity, performance, and educational value.
 
 ### 🔹 3D Graph ploting
 
-![3D_Graph](img/3D_Graph.jpeg)
+![3D_Graph](img/3D_graph.png)
 
 ### 🔹 2D Graph
 
-![2D_Graph](img/2D_Graph.jpeg)
+![2D_Graph](img/2D_graph.png)
 
 ---
 
